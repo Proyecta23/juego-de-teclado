@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego del Teclado</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Juego del Teclado</h1>
+        <p class="subtitle">
+          Presiona la tecla indicada lo más rápido posible antes de que termine el
+          tiempo.
+        </p>
+      </header>
+
+      <section class="game">
+        <div class="status">
+          <div>
+            <span class="status-label">Tiempo:</span>
+            <span id="time" class="status-value">30</span>
+          </div>
+          <div>
+            <span class="status-label">Puntaje:</span>
+            <span id="score" class="status-value">0</span>
+          </div>
+        </div>
+
+        <div class="prompt">
+          <p>Presiona la letra:</p>
+          <span id="target" aria-live="polite">—</span>
+        </div>
+
+        <div class="keyboard" aria-label="Teclado virtual">
+          <div class="keyboard-row">
+            <button data-key="q">Q</button>
+            <button data-key="w">W</button>
+            <button data-key="e">E</button>
+            <button data-key="r">R</button>
+            <button data-key="t">T</button>
+            <button data-key="y">Y</button>
+            <button data-key="u">U</button>
+            <button data-key="i">I</button>
+            <button data-key="o">O</button>
+            <button data-key="p">P</button>
+          </div>
+          <div class="keyboard-row">
+            <button data-key="a">A</button>
+            <button data-key="s">S</button>
+            <button data-key="d">D</button>
+            <button data-key="f">F</button>
+            <button data-key="g">G</button>
+            <button data-key="h">H</button>
+            <button data-key="j">J</button>
+            <button data-key="k">K</button>
+            <button data-key="l">L</button>
+            <button data-key="ñ">Ñ</button>
+          </div>
+          <div class="keyboard-row">
+            <button data-key="z">Z</button>
+            <button data-key="x">X</button>
+            <button data-key="c">C</button>
+            <button data-key="v">V</button>
+            <button data-key="b">B</button>
+            <button data-key="n">N</button>
+            <button data-key="m">M</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="start">Comenzar</button>
+          <button id="restart" class="secondary" disabled>Reiniciar</button>
+        </div>
+      </section>
+
+      <section class="summary" aria-live="polite">
+        <p id="message">Presiona "Comenzar" para iniciar la partida.</p>
+        <ul id="history" class="history" aria-label="Historial de respuestas"></ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Consejos: mantén una postura cómoda, mira la pantalla y presiona la tecla
+        indicada sin mirar el teclado.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
